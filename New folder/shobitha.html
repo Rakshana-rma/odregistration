@@ -1,0 +1,89 @@
+<html>
+
+<head>
+    <title> student</title>
+    <style>
+        .register {
+            background-image: url("nandha\ image2");
+            background-size: cover;
+            padding: 3%;
+            font-size: xx-large;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="register">
+        <h1> student OnDuty Registration Form</h1>
+
+        <form >
+
+            <label for="name">Student Name:</label><br>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="rollno">Register Number:</label><br>
+            <input type="text" id="rollno" name="rollno" required>
+            <br><br>
+
+            <label for="department">Department:</label><br>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="CSE">Computer Science Engineering</option>
+                <option value="IT">Information Technology</option>
+                <option value="ECE">Electronics and Communication</option>
+                <option value="EEE">Electrical and Electronics</option>
+                <option value="MECH">Mechanical Engineering</option>
+                <option value="CIVIL">Civil Engineering</option>
+                <option value="AI&DS">artificial intelligence and data science</option>
+            </select>
+            <br><br>
+
+            <label for="year">Year of Study:</label><br>
+            <select id="year" name="year" required>
+                <option value="">Select Year</option>
+                <option value="1">First Year</option>
+                <option value="2">Second Year</option>
+                <option value="3">Third Year</option>
+                <option value="4">Fourth Year</option>
+            </select>
+            <br><br>
+
+            <label for="event">Event or Purpose:</label><br>
+            <select id="event" name="event" required> <option value="">Select event</option>
+                <option value="1">Technical events</option>
+                <option value="2">Non techinal events</option>
+                <option value="3">Sports events</option>
+                <option value="4">other purposes</option>
+
+            </select>
+            <br><br>
+
+            <label for="fromdate">From Date:</label><br>
+            <input type="date" id="fromdate" name="fromdate" required>
+            <br><br>
+
+            <label for="todate">To Date:</label><br>
+            <input type="date" id="todate" name="todate" required>
+            <br><br>
+
+            <label for="reason">Reason for OnDuty:</label><br>
+            <textarea id="reason" name="reason" rows="4" cols="30" required></textarea>
+            <br><br>
+            <button onclick="submitted()">
+                submit
+            </button>
+        
+        </form>
+    </section>
+
+
+    <script>
+        function submitted() {
+            alert("you have submitted  your od successfully")
+        }
+    </script>
+
+</body>
+
+</html>
